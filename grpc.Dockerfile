@@ -1,4 +1,4 @@
-FROM golang:1.20 AS build-stage
+FROM golang:1.25 AS build-stage
 # Set destination for COPY
 WORKDIR /app
 # Download Go modules
