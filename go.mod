@@ -1,6 +1,6 @@
 module go-users-service
 
-go 1.20
+go 1.25
 
 require (
 	github.com/go-faster/errors v0.7.0
